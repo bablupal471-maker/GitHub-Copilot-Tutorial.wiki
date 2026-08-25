@@ -93,13 +93,3 @@ GITHUB-COPILOT-TUTORIAL/
 └── Day-15/
 ```
 
----
-
-## ⭐ Author
-
-**Bablu Pal**
-
-WordPress Developer | Frontend Developer | GitHub Learner
-
-Happy Coding! 🚀
-
